@@ -1,0 +1,117 @@
+.stepper {
+    display: grid;
+    gap: 18px;
+}
+
+.stepper-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.step-title {
+    margin: 0 0 6px 0;
+}
+
+.step-desc {
+    margin: 0;
+    opacity: 0.9;
+    max-width: 90ch;
+    line-height: 1.5;
+}
+
+.step-meta {
+    display: grid;
+    justify-items: end;
+    gap: 10px;
+    min-width: 140px;
+}
+
+.step-count {
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.progress {
+    display: flex;
+    gap: 8px;
+}
+
+.progress-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    border: 2px solid rgba(30, 42, 56, 0.35);
+    background: rgba(30, 42, 56, 0.08);
+}
+
+.progress-dot.active {
+    background: rgba(30, 42, 56, 0.95);
+    border-color: rgba(30, 42, 56, 0.95);
+}
+
+.lottie-stage {
+    position: relative;
+    width: 100%;
+    min-height: 360px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #f0f5fb;
+    border: 1px solid #d4dde8;
+    display: grid;
+    place-items: center;
+}
+
+.lottie-layer {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: scale(0.98);
+    transition: opacity 300ms ease, transform 300ms ease;
+    display: grid;
+    place-items: center;
+    padding: 10px;
+}
+
+.lottie-layer.is-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.lottie-layer svg {
+    width: min(900px, 100%);
+    height: auto;
+}
+
+.stepper-controls {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 4px;
+}
+
+.stepper-controls button {
+    padding: 10px 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #1e2a38;
+    color: #fff;
+}
+
+.stepper-controls button:hover {
+    filter: brightness(1.05);
+}
+
+.stepper-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.hint {
+    text-align: center;
+    opacity: 0.85;
+    margin: 0;
+}

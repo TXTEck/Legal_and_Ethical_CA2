@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>What Are Data Brokers?</title>
+    <link rel="stylesheet" href="css/dataBrokers.css">
+    <link rel="stylesheet" href="css/base.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <h1>What Are Data Brokers?</h1>
+        <p>Understanding the hidden industry behind personal data collection and resale.</p>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dataBrokers.html">What Are Data Brokers</a></li>
+            <li><a href="dataSold.html">How Data Is Sold & Used</a></li>
+            <li><a href="legalEthical.html">Legal & Ethical Issues</a></li>
+            <li><a href="caseStudies.html">Case Studies</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="references.html">References</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <section class="section">
+            <h2>What Are Data Brokers</h2>
+            <p>
+                Data brokers are companies that collect, aggregate, analyse, and sell personal information about
+                individuals.
+                Unlike platforms such as social media or online retailers, users rarely interact directly with data
+                brokers
+                and are often unaware that these organisations hold detailed profiles about them.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>How Data Brokers Differ from Familiar Online Platforms</h2>
+            <p>
+                Many people assume that their personal data is only stored by services they knowingly use.
+                However, data brokers differ in several key ways:
+            </p>
+
+            <ul>
+                <li>Users do not sign up to data broker services</li>
+                <li>Data is often collected indirectly through third parties</li>
+                <li>Individuals are rarely informed that their data has been obtained</li>
+                <li>Profiles are created by combining multiple datasets</li>
+            </ul>
+
+            <p>
+                As a result, data brokers can build more comprehensive profiles than any single online service.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>What Types of Data Do Data Brokers Collect?</h2>
+            <p>
+                Data brokers collect both explicit data and inferred data.
+                Explicit data includes information directly generated through digital activity, while inferred data
+                involves predictions about personal traits or behaviours.
+            </p>
+
+            <div class="image-grid">
+                <div>
+                    <img src="../images/db1.png" class="content-image" alt="Example of data broker data collection">
+                </div>
+            </div>
+
+            <p>
+                More controversially, data brokers use algorithms to infer sensitive traits such as political views,
+                health conditions, or financial vulnerability, even when individuals have never disclosed this
+                information.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Where Does This Data Come From?</h2>
+            <p>
+                Data brokers acquire information from a wide range of sources, including:
+            </p>
+
+            <ul>
+                <li>Mobile applications that share data with third parties</li>
+                <li>Websites using tracking and analytics technologies</li>
+                <li>Retailers and loyalty programmes</li>
+                <li>Advertising networks</li>
+                <li>Public and semi-public records</li>
+            </ul>
+
+            <p>
+                Once collected, this data is continuously updated and combined to maintain detailed personal profiles.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Examples of Data Broker Companies</h2>
+
+            <p>
+                The data broker industry includes a wide range of companies operating largely behind the scenes.
+                Below are examples of well-known data brokers. Click on a company to learn more about its role
+                in the personal data ecosystem.
+            </p>
+
+            <div class="broker-grid">
+
+                <div class="broker-card" onclick="openModal('acxiomModal')">
+                    <img src="../images/acxiom.jpg" alt="Acxiom logo">
+                </div>
+
+                <div class="broker-card" onclick="openModal('experianModal')">
+                    <img src="../images/experian.png" alt="Experian logo">
+                </div>
+
+                <div class="broker-card" onclick="openModal('oracleModal')">
+                    <img src="../images/oracle.jpg" alt="Oracle Data Cloud logo">
+                </div>
+
+                <div class="broker-card" onclick="openModal('liverampModal')">
+                    <img src="../images/liveramp.png" alt="LiveRamp logo">
+                </div>
+
+            </div>
+        </section>
+
+        <div id="acxiomModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('acxiomModal')">&times;</span>
+                <h3>Acxiom</h3>
+                <p>
+                    Acxiom is one of the largest data brokers globally. It collects consumer data from online
+                    behaviour, retail purchases, and public records, and provides data-driven insights mainly
+                    for advertising, marketing, and customer analytics.
+                </p>
+            </div>
+        </div>
+
+        <div id="experianModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('experianModal')">&times;</span>
+                <h3>Experian</h3>
+                <p>
+                    Experian is widely known for credit reporting but also operates as a data broker.
+                    It maintains extensive consumer profiles used for identity verification, credit scoring,
+                    and targeted marketing.
+                </p>
+            </div>
+        </div>
+
+        <div id="oracleModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('oracleModal')">&times;</span>
+                <h3>Oracle Data Cloud</h3>
+                <p>
+                    Oracle Data Cloud aggregates data from online tracking, loyalty programmes, and third-party
+                    sources. This data supports targeted advertising, audience segmentation, and predictive analytics.
+                </p>
+            </div>
+        </div>
+
+        <div id="liverampModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('liverampModal')">&times;</span>
+                <h3>LiveRamp</h3>
+                <p>
+                    LiveRamp specialises in identity resolution, linking online and offline data.
+                    It allows companies to match individuals across devices and platforms, enabling
+                    cross-channel tracking and personalised advertising.
+                </p>
+            </div>
+        </div>
+
+        <p class="reflection-note">
+            These companies operate largely behind the scenes, meaning individuals are often unaware that
+            their personal information is being collected, combined, and sold by organisations they have
+            never directly interacted with.
+        </p>
+        </section>
+
+    </div>
+
+    <footer>
+        “Your data tells a story - you deserve to know who’s reading it.”
+    </footer>
+    <script src="javascript/script.js"></script>
+    
+</body>
+
+</html>

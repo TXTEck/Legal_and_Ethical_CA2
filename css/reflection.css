@@ -1,0 +1,64 @@
+
+.learned-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.learned-item {
+    background: #fafcff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.learned-item h3 {
+    margin-top: 0;
+    color: #1e2a38;
+}
+
+.eval-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+}
+
+.eval-card {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.04);
+}
+
+.eval-card h3 {
+    margin-top: 0;
+    color: #1e2a38;
+}
+
+.eval-note {
+    margin-top: 10px;
+    line-height: 1.65;
+    opacity: 0.9;
+}
+
+
+.bullets {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.65;
+}
+
+.bullets li {
+    margin: 10px 0;
+}
+
+.final-conclusion {
+    margin-top: 14px;
+    padding: 14px;
+    border-left: 5px solid #1e2a38;
+    background: #eef3fa;
+    border-radius: 10px;
+    line-height: 1.65;
+}

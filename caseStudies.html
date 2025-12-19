@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case Studies</title>
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/caseStudies.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <h1>Case Studies</h1>
+        <p>Three major GDPR-linked cases that show how data trading, profiling, and consent systems can cause legal and
+            ethical harm.</p>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dataBrokers.html">What Are Data Brokers</a></li>
+            <li><a href="dataSold.html">How Data Is Sold & Used</a></li>
+            <li><a href="legalEthical.html">Legal & Ethical Issues</a></li>
+            <li><a href="caseStudies.html">Case Studies</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="#">References</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="section">
+            <h2>Real World Cases</h2>
+
+            <div class="explorer">
+
+                <aside class="case-list" aria-label="Case list">
+                    <button class="case-card is-active" type="button" data-case="criteo">
+                        <img class="case-logo" src="../images/criteo_logo.png" alt="Criteo logo">
+                        <div class="case-text">
+                            <div class="case-title">CNIL v Criteo</div>
+                            <div class="case-sub">€40M fine • personalised advertising</div>
+                        </div>
+                    </button>
+
+                    <button class="case-card" type="button" data-case="iab">
+                        <img class="case-logo" src="../images/IAB.png" alt="IAB logo">
+                        <div class="case-text">
+                            <div class="case-title">Belgian DPA v IAB Europe (TCF)</div>
+                            <div class="case-sub">Industry-wide consent framework</div>
+                        </div>
+                    </button>
+
+                    <button class="case-card" type="button" data-case="bisnode">
+                        <img class="case-logo" src="../images/bisnode.png" alt="Bisnode logo">
+                        <div class="case-text">
+                            <div class="case-title">UODO v Bisnode</div>
+                            <div class="case-sub">Article 14 notice • indirect collection</div>
+                        </div>
+                    </button>
+                </aside>
+
+                <section class="case-panel" aria-live="polite">
+                    <div class="panel-head">
+                        <div>
+                            <h3 id="panelTitle">CNIL v Criteo</h3>
+                            <p id="panelSummary" class="panel-summary"></p>
+                        </div>
+
+                        <div class="view-toggle" role="tablist" aria-label="Legal and ethical toggle">
+                            <button class="toggle-btn is-active" type="button" data-view="legal" role="tab"
+                                aria-selected="true">
+                                Legal (GDPR)
+                            </button>
+                            <button class="toggle-btn" type="button" data-view="ethical" role="tab"
+                                aria-selected="false">
+                                Ethical impact
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="panel-body">
+                        <div class="detail-block">
+                            <h4>What happened</h4>
+                            <ul id="panelWhat" class="bullets"></ul>
+                        </div>
+
+                        <div class="detail-block">
+                            <h4 id="issuesTitle">GDPR issues highlighted</h4>
+                            <ul id="panelIssues" class="bullets"></ul>
+                        </div>
+
+                        <div class="detail-block">
+                            <h4>Outcome</h4>
+                            <ul id="panelOutcome" class="bullets"></ul>
+                        </div>
+
+                        <div class="detail-block">
+                            <h4>Why it mattered</h4>
+                            <ul id="panelWhy" class="bullets"></ul>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        “Your data tells a story - you deserve to know who’s reading it.”
+    </footer>
+
+    <script src="../javascript/script.js"></script>
+    <script src="../javascript/caseStudies.js"></script>
+</body>
+
+</html>

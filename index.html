@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Legal and Ethical Issues of the Data Broker Industry</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <h1>Legal and Ethical Issues of the Data Broker Industry</h1>
+        <p>Understanding how personal information becomes a commodity in the digital age.</p>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dataBrokers.html">What Are Data Brokers</a></li>
+            <li><a href="dataSold.html">How Data Is Sold & Used</a></li>
+            <li><a href="legalEthical.html">Legal & Ethical Issues</a></li>
+            <li><a href="caseStudies.html">Case Studies</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="references.html">References</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What do you think happens to your data when you use a free app?</h2>
+
+            <div class="fact-cards">
+                <div class="fact-card" onclick="openModal('modal1')">The app collects it</div>
+                <div class="fact-card" onclick="openModal('modal2')">Advertisers receive it</div>
+                <div class="fact-card" onclick="openModal('modal3')">Unknown third parties</div>
+                <div class="fact-card" onclick="openModal('modal4')">I'm not sure</div>
+            </div>
+
+            <div id="modal1" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal1')">&times;</span>
+                    <h3>Only the app collects it</h3>
+                    <p>Partially true — apps collect your data, but many silently share it with analytics partners and
+                        advertising networks.</p>
+                </div>
+            </div>
+
+            <div id="modal2" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal2')">&times;</span>
+                    <h3>Advertisers receive it</h3>
+                    <p>Correct — advertisers often receive behavioural information to build targeted advertising
+                        profiles.</p>
+                </div>
+            </div>
+
+            <div id="modal3" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal3')">&times;</span>
+                    <h3>Unknown third parties</h3>
+                    <p>Exactly right — data is frequently passed to unknown intermediaries, including data brokers
+                        you’ve never heard of.</p>
+                </div>
+            </div>
+
+            <div id="modal4" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal4')">&times;</span>
+                    <h3>I'm not sure</h3>
+                    <p>Most users don’t know — and that is what makes the data broker ecosystem so powerful and
+                        invisible.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section index-home">
+            <h2>How Your Data Moves Through the Digital Ecosystem</h2>
+            <p>
+                This interactive visual illustrates how your personal data can travel far beyond the service you
+                originally shared it with.
+            </p>
+
+            <div class="data-diagram">
+
+                <div class="diagram-item" onclick="openModal('flow1')">
+                    <div class="icon">👤</div>
+                    <p>You</p>
+                </div>
+
+                <div class="arrow">➜</div>
+
+                <div class="diagram-item" onclick="openModal('flow2')">
+                    <div class="icon">📱</div>
+                    <p>Apps &amp; Websites</p>
+                </div>
+
+                <div class="arrow">➜</div>
+
+                <div class="diagram-item" onclick="openModal('flow3')">
+                    <div class="icon">📊</div>
+                    <p>Ad Networks</p>
+                </div>
+
+                <div class="arrow">➜</div>
+
+                <div class="diagram-item" onclick="openModal('flow4')">
+                    <div class="icon">🗂️</div>
+                    <p>Data Brokers</p>
+                </div>
+
+                <div class="arrow">➜</div>
+
+                <div class="diagram-item" onclick="openModal('flow5')">
+                    <div class="icon">🏢</div>
+                    <p>Buyers</p>
+                </div>
+
+            </div>
+
+            <div id="flow1" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('flow1')">&times;</span>
+                    <h3>You - The Data Source</h3>
+                    <p>Every digital action you take — installing apps, browsing, shopping, or enabling location
+                        services — creates data points about your behaviour, preferences, and movements.</p>
+                </div>
+            </div>
+
+            <div id="flow2" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('flow2')">&times;</span>
+                    <h3>Apps &amp; Websites</h3>
+                    <p>Apps collect information such as device identifiers, location, browsing habits, purchases, and
+                        interaction patterns. Many share this data with analytics companies and advertisers.</p>
+                </div>
+            </div>
+
+            <div id="flow3" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('flow3')">&times;</span>
+                    <h3>Advertising Networks</h3>
+                    <p>Ad networks build behavioural profiles for targeted ads. They link your app data, browsing
+                        history, and device information to track you across the internet.</p>
+                </div>
+            </div>
+
+            <div id="flow4" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('flow4')">&times;</span>
+                    <h3>Data Brokers</h3>
+                    <p>Data brokers aggregate data from thousands of sources, generate predictions about your income,
+                        health, interests, or political alignment, and sell detailed digital dossiers.</p>
+                </div>
+            </div>
+
+            <div id="flow5" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('flow5')">&times;</span>
+                    <h3>Buyers</h3>
+                    <p>Insurance companies, political campaigns, financial institutions, marketers, and even law
+                        enforcement purchase data to influence decisions, target ads, or assess risk.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Why This Matters</h2>
+            <p>
+                Although the data-sharing process is invisible, its consequences directly affect individuals.
+                Personal information may influence insurance prices, political advertising, job opportunities,
+                and even security risks when sensitive data is mishandled.
+            </p>
+
+            <p>Some key risks include:</p>
+            <ul>
+                <li>Loss of privacy and autonomy</li>
+                <li>Behavioural manipulation through targeted content</li>
+                <li>Discrimination via inferred health or financial data</li>
+                <li>Exposure through large-scale data breaches</li>
+                <li>Lack of transparency or meaningful consent</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>What This Website Will Explore</h2>
+            <p>
+                This project reflects my growing awareness of how personal data travels far beyond its original context.
+                Through researching the data broker industry, I began to understand how complex and hidden these
+                ecosystems are.
+                This website explores the <strong>legal frameworks</strong>, <strong>ethical concerns</strong>, and
+                <strong>real-world case studies</strong> that reveal why data brokerage is one of the most important
+                digital issues today.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+    “Your data tells a story - you deserve to know who’s reading it.”
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>

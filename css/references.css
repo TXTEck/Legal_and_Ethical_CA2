@@ -1,0 +1,23 @@
+.refs-note {
+    max-width: 95ch;
+    line-height: 1.65;
+    opacity: 0.92;
+}
+
+.refs-list {
+    margin-top: 12px;
+    line-height: 1.75;
+}
+
+.refs-list li {
+    margin: 10px 0;
+}
+
+.refs-list a {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.refs-list .asset {
+    opacity: 0.95;
+}

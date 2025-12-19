@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How Data Is Sold & Used</title>
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/dataSold.css" />
+</head>
+
+<body>
+    <header class="page-header">
+        <h1>How Data Is Sold & Used</h1>
+        <p>An interactive step-by-step story.</p>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dataBrokers.html">What Are Data Brokers</a></li>
+            <li><a href="dataSold.html">How Data Is Sold & Used</a></li>
+            <li><a href="legalEthical.html">Legal & Ethical Issues</a></li>
+            <li><a href="caseStudies.html">Case Studies</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="references.html">References</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="section stepper">
+            <div class="stepper-top">
+                <div class="step-copy">
+                    <h2 id="stepTitle" class="step-title">Loading…</h2>
+                    <p id="stepDesc" class="step-desc"></p>
+                </div>
+
+                <div class="step-meta">
+                    <div class="progress" id="progressDots" aria-label="Progress"></div>
+                    <div class="step-count" id="stepCount"></div>
+                </div>
+            </div>
+
+            <div class="lottie-stage" aria-label="Animation stage">
+                <div class="lottie-layer is-visible" id="lottieA" aria-hidden="false"></div>
+                <div class="lottie-layer" id="lottieB" aria-hidden="true"></div>
+            </div>
+
+            <div class="stepper-controls">
+                <button id="prevBtn" type="button">Back</button>
+                <button id="nextBtn" type="button">Next</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        “Your data tells a story - you deserve to know who’s reading it.”
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+    <script src="javascript/script.js"></script>
+    <script src="javascript/dataSold.js"></script>
+</body>
+
+</html>

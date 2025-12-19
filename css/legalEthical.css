@@ -1,0 +1,249 @@
+.explorer {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+
+.issue-list {
+    display: grid;
+    gap: 12px;
+}
+
+.issue-card {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+    align-items: center;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #dcdcdc;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.issue-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+    background: #eef3fa;
+}
+
+.issue-card.is-active {
+    border: 2px solid #1e2a38;
+    background: #eef3fa;
+}
+
+.issue-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #dcdcdc;
+    background: #f7f9fc;
+    font-size: 20px;
+}
+
+.issue-title {
+    font-weight: 900;
+    color: #1e2a38;
+}
+
+.issue-sub {
+    font-size: 13px;
+    opacity: 0.85;
+    margin-top: 2px;
+}
+
+.issue-panel {
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.05);
+    min-height: 520px;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.panel-summary {
+    margin: 6px 0 0;
+    opacity: 0.9;
+    max-width: 90ch;
+}
+
+.view-toggle {
+    display: flex;
+    gap: 10px;
+    padding: 6px;
+    border-radius: 999px;
+    border: 1px solid #dcdcdc;
+    background: #f7f9fc;
+}
+
+.toggle-btn {
+    border: none;
+    background: transparent;
+    padding: 8px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 800;
+    color: #1e2a38;
+    opacity: 0.8;
+}
+
+.toggle-btn.is-active {
+    background: #1e2a38;
+    color: #fff;
+    opacity: 1;
+}
+
+.panel-grid-simple {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.card {
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    padding: 14px;
+    background: #fafcff;
+}
+
+.card h4 {
+    margin: 0 0 10px;
+    color: #1e2a38;
+}
+
+.bullets {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.bullets li {
+    margin: 8px 0;
+}
+
+.muted {
+    margin: 0 0 10px;
+    opacity: 0.85;
+    font-size: 13px;
+}
+
+.cite-items {
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+    opacity: 0.95;
+}
+
+.cite-pill {
+    display: inline-block;
+    padding: 6px 10px;
+    border: 1px solid #dcdcdc;
+    border-radius: 999px;
+    background: #fff;
+}
+
+.issue-panel {
+    min-height: 640px;
+}
+
+.panel-grid-simple {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.panel-grid-simple .card {
+    min-height: 420px;
+    height: 100%;
+}
+
+.bullets li {
+    margin: 10px 0;
+}
+
+@media (max-width: 980px) {
+    .explorer {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-grid-simple {
+        grid-template-columns: 1fr;
+    }
+}
+
+.framework-intro {
+    max-width: 90ch;
+    line-height: 1.65;
+    opacity: 0.92;
+}
+
+.framework-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+    align-items: stretch;
+}
+
+.framework-card {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.04);
+}
+
+.framework-top {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.framework-badge {
+    font-weight: 900;
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #dcdcdc;
+    background: #f7f9fc;
+    color: #1e2a38;
+    white-space: nowrap;
+}
+
+.framework-card h3 {
+    margin: 0;
+    color: #1e2a38;
+}
+
+.framework-def {
+    margin: 10px 0 12px;
+    line-height: 1.65;
+    opacity: 0.92;
+}
+
+.framework-card h4 {
+    margin: 14px 0 8px;
+    color: #1e2a38;
+}
+@media (max-width: 980px) {
+    .framework-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
